@@ -1,4 +1,71 @@
 {
+  "yukai": {
+    "name": "誘界",
+    "description": "2026年の高専祭で展示した校舎探索型VRホラーゲーム。企画・技術統括からゲーム制作、展示にまつわるシステム開発まで携わった。",
+    "type": "game",
+    "status": "completed",
+    "featured": true,
+    "period": "2026年5月〜12月",
+    "role": "プロジェクトマネージャー / テックリード",
+    "developmentType": "team",
+    "teamSize": null,
+    "technologies": [
+      "Unity 6",
+      "C#",
+      "OpenXR",
+      "Blender",
+      "React",
+      "TypeScript",
+      "Cloudflare Workers",
+      "JavaScript"
+    ],
+    "image": {
+      "type": "file",
+      "src": "./src/assets/projects/yukai/key-visual.webp",
+      "alt": "誘界 公式キービジュアル"
+    },
+    "links": {
+      "github": null,
+      "demo": null,
+      "article": null,
+      "archive": "https://omuct-24s-icourse.github.io/2026-Kosen-Fes-Archive/"
+    },
+    "highlights": [
+      "Unity 6・OpenXRによるVR／PC両対応のゲーム制作",
+      "点群データと写真を参考に校舎を3Dで再構成",
+      "企画・ゲーム設計・プログラミング・サウンド・テストを担当",
+      "チームで展示予約システムを開発し、記念撮影アプリと展示アーカイブも制作"
+    ],
+    "modal": {
+      "detailedDescription": "校舎の2階を探索し、手掛かりを集めて10分以内の脱出を目指すVRホラーゲームです。クラスの展示プロジェクトでプロジェクトマネージャー兼テックリードを務め、ゲーム設計、シナリオ・キャラクター設計、3Dモデリング、プログラミング、サウンド、デバッグに携わりました。展示に向けてチームで来場者の受付・順番待ち・呼び出しを管理する予約システムを開発し、記念写真を撮影・加工できるWebアプリ「誘界カメラ」も制作しました。展示終了後には、作品紹介、公式ガイドブック、制作記録をまとめたアーカイブを構築しました。",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "./src/assets/projects/yukai/key-visual.webp",
+          "alt": "公式キービジュアル",
+          "caption": "公式キービジュアル"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/yukai/corridor.webp",
+          "alt": "実際の校舎を参考に再構成した廊下（開発時）",
+          "caption": "実際の校舎を参考に再構成した廊下（開発時）"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/yukai/lockers.webp",
+          "alt": "校舎内のロッカー（開発時）",
+          "caption": "校舎内のロッカー（開発時）"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/yukai/watch.webp",
+          "alt": "ゲーム内の懐中時計（開発時）",
+          "caption": "ゲーム内の懐中時計（開発時）"
+        }
+      ]
+    }
+  },
   "nulltasker": {
     "name": "NullTasker",
     "description": "学生のタスクを一覧・カレンダーで管理する Web アプリ。5人チームでリードプログラマーを担当。",

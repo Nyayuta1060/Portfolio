@@ -1,4 +1,71 @@
 {
+  "yukai": {
+    "name": "Yukai (誘界)",
+    "description": "A school-exploration VR horror game exhibited at Kosen Festival 2026. I led the project and its technical direction, developed the game, and worked on supporting exhibition systems.",
+    "type": "game",
+    "status": "completed",
+    "featured": true,
+    "period": "May - December 2026",
+    "role": "Project Manager / Tech Lead",
+    "developmentType": "team",
+    "teamSize": null,
+    "technologies": [
+      "Unity 6",
+      "C#",
+      "OpenXR",
+      "Blender",
+      "React",
+      "TypeScript",
+      "Cloudflare Workers",
+      "JavaScript"
+    ],
+    "image": {
+      "type": "file",
+      "src": "./src/assets/projects/yukai/key-visual.webp",
+      "alt": "Yukai official key visual"
+    },
+    "links": {
+      "github": null,
+      "demo": null,
+      "article": null,
+      "archive": "https://omuct-24s-icourse.github.io/2026-Kosen-Fes-Archive/"
+    },
+    "highlights": [
+      "VR and PC gameplay built with Unity 6 and OpenXR",
+      "3D school environment reconstructed using point-cloud data and photographs",
+      "Planning, game design, programming, sound and testing",
+      "Team-developed reservation system, a commemorative photo app and an exhibition archive"
+    ],
+    "modal": {
+      "detailedDescription": "Yukai is a VR horror game in which players explore the second floor of a school, collect clues and try to escape within ten minutes. As project manager and technical lead for the class exhibition, I contributed to game design, story and character design, 3D modeling, programming, sound and debugging. Our team also developed a reservation system for visitor check-in, queue management and notifications. I built Yukai Cam, a web app for taking and editing commemorative photos, and created an exhibition archive with the official guidebook and production records after the festival.",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "./src/assets/projects/yukai/key-visual.webp",
+          "alt": "Official key visual",
+          "caption": "Official key visual"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/yukai/corridor.webp",
+          "alt": "Reconstructed school corridor (development screenshot)",
+          "caption": "Reconstructed school corridor (development screenshot)"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/yukai/lockers.webp",
+          "alt": "School lockers (development screenshot)",
+          "caption": "School lockers (development screenshot)"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/yukai/watch.webp",
+          "alt": "In-game pocket watch (development screenshot)",
+          "caption": "In-game pocket watch (development screenshot)"
+        }
+      ]
+    }
+  },
   "nulltasker": {
     "name": "NullTasker",
     "description": "A web app for managing student tasks in lists and a calendar. Built by a five-person team, with me as lead programmer.",
