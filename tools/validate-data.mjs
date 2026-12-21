@@ -125,7 +125,7 @@ async function validateProjects(language, projects) {
 		if (!Array.isArray(project.technologies) || project.technologies.length === 0) {
 			reportError(`${prefix}: technologies must be a non-empty array`);
 		}
-		if (!project.links || !isHttpUrl(project.links.github) || !isHttpUrl(project.links.demo) || !isHttpUrl(project.links.article)) {
+		if (!project.links || !['github', 'demo', 'article', 'archive'].every(kind => isHttpUrl(project.links[kind]))) {
 			reportError(`${prefix}: links must be valid http(s) URLs or null`);
 		}
 		if (project.image?.type === 'file') {

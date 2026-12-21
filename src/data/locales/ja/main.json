@@ -70,7 +70,8 @@
     "links": {
       "github": "GitHub",
       "demo": "デモ",
-      "article": "記事"
+      "article": "記事",
+      "archive": "展示アーカイブ"
     },
     "viewDetails": "詳細を見る",
     "closeModal": "閉じる",
