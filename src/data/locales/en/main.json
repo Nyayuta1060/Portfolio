@@ -51,7 +51,7 @@
   },
   "projects": {
     "title": "My Projects",
-    "description": "From student task management to desktop clocks and automation. Explore my role, technologies and screenshots for each project.",
+    "description": "Explore my VR game, web and desktop apps, typesetting libraries and automation tools, along with the roles and technologies behind them.",
     "loading": "Loading project data...",
     "status": {
       "completed": "Completed",
@@ -70,7 +70,8 @@
     "links": {
       "github": "GitHub",
       "demo": "Demo",
-      "article": "Article"
+      "article": "Article",
+      "archive": "Exhibition Archive"
     },
     "viewDetails": "View Details",
     "closeModal": "Close",

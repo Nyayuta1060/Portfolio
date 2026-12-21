@@ -4,6 +4,7 @@
 
 import { logError } from './utils.js';
 import { getProjectDetails } from './projectsData.js';
+import { createIconLink } from './uiHelpers.js';
 import i18n from './i18n.js';
 
 const PROJECT_TYPE_ORDER = [
@@ -156,6 +157,15 @@ function createProjectLinks(links) {
     demoLink.setAttribute('aria-label', i18n.t('projects.links.demo'));
     demoLink.innerHTML = `<i class="fas fa-external-link-alt"></i><span>${i18n.t('projects.links.demo')}</span>`;
     linksDiv.appendChild(demoLink);
+  }
+
+  if (links.archive) {
+    linksDiv.appendChild(createIconLink({
+      href: links.archive,
+      text: i18n.t('projects.links.archive'),
+      icon: 'fas fa-external-link-alt',
+      className: 'project-link-btn'
+    }));
   }
 
   return linksDiv;

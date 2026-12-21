@@ -1,4 +1,71 @@
 {
+  "yukai": {
+    "name": "Yukai (誘界)",
+    "description": "A school-exploration VR horror game exhibited at Kosen Festival 2026. I led the project and its technical direction, developed the game, and worked on supporting exhibition systems.",
+    "type": "game",
+    "status": "completed",
+    "featured": true,
+    "period": "May - December 2026",
+    "role": "Project Manager / Tech Lead",
+    "developmentType": "team",
+    "teamSize": null,
+    "technologies": [
+      "Unity 6",
+      "C#",
+      "OpenXR",
+      "Blender",
+      "React",
+      "TypeScript",
+      "Cloudflare Workers",
+      "JavaScript"
+    ],
+    "image": {
+      "type": "file",
+      "src": "./src/assets/projects/yukai/key-visual.webp",
+      "alt": "Yukai official key visual"
+    },
+    "links": {
+      "github": null,
+      "demo": null,
+      "article": null,
+      "archive": "https://omuct-24s-icourse.github.io/2026-Kosen-Fes-Archive/"
+    },
+    "highlights": [
+      "VR and PC gameplay built with Unity 6 and OpenXR",
+      "3D school environment reconstructed using point-cloud data and photographs",
+      "Planning, game design, programming, sound and testing",
+      "Team-developed reservation system, a commemorative photo app and an exhibition archive"
+    ],
+    "modal": {
+      "detailedDescription": "Yukai is a VR horror game in which players explore the second floor of a school, collect clues and try to escape within ten minutes. As project manager and technical lead for the class exhibition, I contributed to game design, story and character design, 3D modeling, programming, sound and debugging. Our team also developed a reservation system for visitor check-in, queue management and notifications. I built Yukai Cam, a web app for taking and editing commemorative photos, and created an exhibition archive with the official guidebook and production records after the festival.",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "./src/assets/projects/yukai/key-visual.webp",
+          "alt": "Official key visual",
+          "caption": "Official key visual"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/yukai/corridor.webp",
+          "alt": "Reconstructed school corridor (development screenshot)",
+          "caption": "Reconstructed school corridor (development screenshot)"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/yukai/lockers.webp",
+          "alt": "School lockers (development screenshot)",
+          "caption": "School lockers (development screenshot)"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/yukai/watch.webp",
+          "alt": "In-game pocket watch (development screenshot)",
+          "caption": "In-game pocket watch (development screenshot)"
+        }
+      ]
+    }
+  },
   "nulltasker": {
     "name": "NullTasker",
     "description": "A web app for managing student tasks in lists and a calendar. Built by a five-person team, with me as lead programmer.",
@@ -246,6 +313,387 @@
           "caption": "Action Execution History"
         }
       ]
+    }
+  },
+  "mytypstlibs": {
+    "name": "MyTypstLibs",
+    "description": "A collection of custom Typst libraries for reports, slides, worksheets and study notes, with a dedicated distribution site.",
+    "type": "library",
+    "status": "in-progress",
+    "featured": false,
+    "period": "May 2026 - Present",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "Typst",
+      "Polylux",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Shell",
+      "GitHub Pages",
+      "GitHub Releases"
+    ],
+    "image": {
+      "type": "file",
+      "src": "./src/assets/projects/mytypstlibs/slide.png",
+      "alt": "Typst Slide Lib example"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/MyTypstLibs",
+      "demo": "https://nyayuta1060.github.io/MyTypstLibs/",
+      "article": null
+    },
+    "highlights": [
+      "Four libraries for Japanese reports, slides, worksheets and notes",
+      "Version management for releases and development builds",
+      "Catalog with example source, PDF previews and thumbnails",
+      "Installation and development-build updates for Linux and macOS"
+    ],
+    "modal": {
+      "detailedDescription": "I develop custom Typst libraries to make typesetting Japanese reports, presentations and study materials more efficient. The collection includes report with title pages, contents and figure support, slide built on Polylux, worksheet with point totals and answer visibility controls, and note with formatted definitions, theorems and proofs. I also built a catalog site where users can select release or development versions, view example PDFs and obtain installation commands.",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "./src/assets/projects/mytypstlibs/slide.png",
+          "alt": "Slide library example",
+          "caption": "Slide library example"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/mytypstlibs/report.png",
+          "alt": "Report library example",
+          "caption": "Report library example"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/mytypstlibs/worksheet.png",
+          "alt": "Worksheet library example",
+          "caption": "Worksheet library example"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/mytypstlibs/note.png",
+          "alt": "Study note library example",
+          "caption": "Study note library example"
+        }
+      ]
+    }
+  },
+  "ppmc": {
+    "name": "ppmc",
+    "description": "A Rust-based PDF presentation tool with separate presenter and audience windows, designed with future smartphone control in mind.",
+    "type": "desktop-app",
+    "status": "in-progress",
+    "featured": false,
+    "period": "July 2026 onward",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "Rust",
+      "Tauri",
+      "TypeScript",
+      "Vite",
+      "PDFium",
+      "GitHub Actions"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-file-pdf"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/ppmc",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "Synchronized pages in presenter and audience windows",
+      "PDF rendering and caching with PDFium",
+      "Custom presenter note file support",
+      "Distribution workflow for Linux AppImage and deb packages"
+    ],
+    "modal": {
+      "detailedDescription": "ppmc (pdf-presenter-mobile-console) uses PDFs directly as presentation slides. The current prototype implements dual-window display, page synchronization, PDFium rendering and presenter notes with Rust and Tauri. Planned mobile console features include page navigation and timer controls through a smartphone browser."
+    }
+  },
+  "stackboard": {
+    "name": "StackBoard",
+    "description": "A web system for tracking robot circuit boards and their repair history using QR codes.",
+    "type": "web-app",
+    "status": "completed",
+    "featured": false,
+    "period": "May 2026",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "Fastify",
+      "Drizzle ORM",
+      "SQLite",
+      "Vite"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-microchip"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/StackBoard",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "QR codes identify individual boards",
+      "Centralized status updates and repair logs",
+      "Fastify API and SQLite data storage",
+      "Backup operations through a CLI"
+    ],
+    "modal": {
+      "detailedDescription": "Built to share circuit-board status and repair records for robotics activities. QR codes identify individual boards so users can update their state and add repair logs. A TypeScript web interface connects to a Fastify API, with Drizzle ORM and SQLite handling data storage."
+    }
+  },
+  "quizadmin": {
+    "name": "QuizAdmin",
+    "description": "A real-time quiz system for smartphone participants, with question delivery, answer collection, scoring and rankings.",
+    "type": "web-app",
+    "status": "completed",
+    "featured": false,
+    "period": "April 2026",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "Socket.IO",
+      "SQLite"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-circle-question"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/QuizAdmin",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "Real-time questions and answer status via Socket.IO",
+      "Multiple-choice and written answers with adjudication",
+      "Score tracking and live rankings",
+      "SQLite question sets and QR-code invitations"
+    ],
+    "modal": {
+      "detailedDescription": "A quiz administration web app that lets a host broadcast questions and participants answer from smartphones. The host can monitor submissions, judge answers and adjust scores, while results and rankings update in real time. It also supports reusable question sets and restoring a participant's answer draft after reconnecting."
+    }
+  },
+  "seat-exchanger": {
+    "name": "SeatExchanger",
+    "description": "A classroom seating web app built in Elixir, with class and student management, seat visualization and constrained reshuffling.",
+    "type": "web-app",
+    "status": "completed",
+    "featured": false,
+    "period": "September 2025 - May 2026",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "Elixir",
+      "Phoenix",
+      "LiveView",
+      "Ecto",
+      "SQLite",
+      "Nerves"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-chair"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/Seat-Exchanger",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "Class, student and seating management",
+      "Random and constraint-based reshuffling",
+      "Seat visualization with Phoenix LiveView",
+      "Embedded deployment support through Nerves"
+    ],
+    "modal": {
+      "detailedDescription": "A web app for registering classroom layouts and students, generating seating arrangements and managing seats. It supports random and constraint-based layouts as well as seat swaps. Elixir and Phoenix LiveView power the interface, while Ecto and SQLite manage classroom and seating data. The project also supports deployment on embedded devices with Nerves."
+    }
+  },
+  "advtodoapp": {
+    "name": "AdvTodoApp",
+    "description": "A to-do app with fictional sponsor ads, combining task management with playful ad-dismissal interactions.",
+    "type": "web-app",
+    "status": "completed",
+    "featured": false,
+    "period": "October - December 2026",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "CSS"
+    ],
+    "image": {
+      "type": "file",
+      "src": "./src/assets/projects/advtodoapp/task-dashboard.png",
+      "alt": "AdvTodoApp task dashboard"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/AdvTodoApp",
+      "demo": "https://nyayuta1060.github.io/AdvTodoApp/",
+      "article": null
+    },
+    "highlights": [
+      "Task deadlines, priorities, categories and notes",
+      "Different ad-dismissal interactions for each fictional product",
+      "Fictional product pages and ad-free mode purchase demo",
+      "Mobile-friendly design and GitHub Pages deployment"
+    ],
+    "modal": {
+      "detailedDescription": "Inspired by ad-heavy websites, this to-do app shows fictional sponsor ads when tasks are completed. Users dismiss them through interactions such as unpacking a parcel or navigating several confirmation screens. Ad content and dismissal logic are separated so different products can have different interactions. The app also provides everyday task-management features such as deadline and category filters.",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "./src/assets/projects/advtodoapp/task-dashboard.png",
+          "alt": "Task dashboard and sponsor ads",
+          "caption": "Task dashboard and sponsor ads"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/advtodoapp/package-ad.png",
+          "alt": "Parcel-unpacking ad interaction",
+          "caption": "Parcel-unpacking ad interaction"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/advtodoapp/confirmation-ad.png",
+          "alt": "Multi-step confirmation ad",
+          "caption": "Multi-step confirmation ad"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/advtodoapp/mobile-ad-free.png",
+          "alt": "Ad-free mode on a smartphone",
+          "caption": "Ad-free mode on a smartphone"
+        }
+      ]
+    }
+  },
+  "luanti-server-gui": {
+    "name": "Luanti Server GUI",
+    "description": "A desktop tool for starting, stopping and monitoring a Docker Compose-based Luanti server.",
+    "type": "desktop-app",
+    "status": "completed",
+    "featured": false,
+    "period": "November 2026",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "Python",
+      "Tkinter",
+      "Docker",
+      "Docker Compose"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-server"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/Luanti-Server-GUI",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "Start, stop and restart the server",
+      "View server status and logs",
+      "Monitor CPU and memory usage",
+      "Tkinter-based GUI"
+    ],
+    "modal": {
+      "detailedDescription": "I configured a Luanti game server with Docker Compose and created a management interface with Python and Tkinter. Routine server operations are available through buttons, with server status, logs, CPU usage and memory usage displayed in the same interface."
+    }
+  },
+  "dotfiles": {
+    "name": "dotfiles",
+    "description": "Automates Ubuntu development-environment setup and personal configuration management with interactive setup, symlink installation and validation.",
+    "type": "automation",
+    "status": "in-progress",
+    "featured": false,
+    "period": "June 2026 - Present",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "Shell",
+      "Bash",
+      "Zsh",
+      "Git",
+      "Ubuntu"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-terminal"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/dotfiles",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "Interactive installer with selectable setup options",
+      "Management of development tools, shell and editor configuration",
+      "Symlink installation and existing-config backups",
+      "Dry-run mode and configuration validation"
+    ],
+    "modal": {
+      "detailedDescription": "I manage shell, editor and terminal settings along with setup scripts in Git to reproduce my development environment on new machines. An interactive script supports full Ubuntu setup, linking configurations only and adding a LaTeX environment. It also includes backups of existing settings, a dry-run mode and post-installation validation."
+    }
+  },
+  "pydiscussassister": {
+    "name": "PyDiscussAssister",
+    "description": "A real-time speech recognition tool that transcribes microphone audio using Whisper.",
+    "type": "ai-ml",
+    "status": "completed",
+    "featured": false,
+    "period": "April 2025",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "Python",
+      "Whisper",
+      "PyTorch",
+      "PyAudio",
+      "FFmpeg"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-microphone"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/PyDiscussAssister",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "Continuous microphone audio capture",
+      "Local speech recognition using Whisper",
+      "Transcription updates at short intervals"
+    ],
+    "modal": {
+      "detailedDescription": "A Python speech recognition app built to make the contents of conversations and discussions available as text. It captures microphone input with PyAudio and transcribes the audio at regular intervals using the Whisper model."
     }
   }
 }

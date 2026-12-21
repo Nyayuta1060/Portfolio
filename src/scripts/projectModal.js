@@ -17,6 +17,7 @@ const MODAL_ICONS = {
   GITHUB: 'fab fa-github',
   DEMO: 'fas fa-external-link-alt',
   ARTICLE: 'fas fa-newspaper',
+  ARCHIVE: 'fas fa-external-link-alt',
   VIDEO_PLAY: 'fas fa-play-circle',
   NAV_PREV: 'fas fa-chevron-left',
   NAV_NEXT: 'fas fa-chevron-right',
@@ -388,7 +389,7 @@ function renderGallery(project) {
  * @param {Object} project - プロジェクトデータ
  */
 function renderLinks(project) {
-  const links = ['github', 'demo', 'article'].filter(kind => project.links[kind]).map(kind => createIconLink({
+  const links = ['github', 'demo', 'article', 'archive'].filter(kind => project.links[kind]).map(kind => createIconLink({
     href: project.links[kind],
     text: i18n.t(`projects.links.${kind}`),
     icon: MODAL_ICONS[kind.toUpperCase()],
