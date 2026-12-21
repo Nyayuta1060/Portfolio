@@ -336,7 +336,11 @@ function getLevelClass(level) {
     '初級': 'beginner',
     '中級': 'intermediate',
     '上級': 'advanced',
-    'エキスパート': 'expert'
+    'エキスパート': 'expert',
+    'Beginner': 'beginner',
+    'Intermediate': 'intermediate',
+    'Advanced': 'advanced',
+    'Expert': 'expert'
   };
   return levelMap[level] || 'intermediate';
 }
