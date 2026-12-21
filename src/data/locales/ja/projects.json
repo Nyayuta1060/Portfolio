@@ -314,5 +314,386 @@
         }
       ]
     }
+  },
+  "mytypstlibs": {
+    "name": "MyTypstLibs",
+    "description": "レポート・スライド・演習プリント・学習ノート用の自作Typstライブラリと配布サイト。",
+    "type": "library",
+    "status": "in-progress",
+    "featured": false,
+    "period": "2026年5月〜現在",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "Typst",
+      "Polylux",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Shell",
+      "GitHub Pages",
+      "GitHub Releases"
+    ],
+    "image": {
+      "type": "file",
+      "src": "./src/assets/projects/mytypstlibs/slide.png",
+      "alt": "Typst Slide Lib の使用例"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/MyTypstLibs",
+      "demo": "https://nyayuta1060.github.io/MyTypstLibs/",
+      "article": null
+    },
+    "highlights": [
+      "日本語レポート・スライド・演習プリント・ノート向けの4種類のライブラリ",
+      "バージョンごとの配布版・開発版の管理",
+      "使用例のソース・PDF・サムネイルを確認できる配布サイト",
+      "Linux・macOS向けのインストール・開発版更新機能"
+    ],
+    "modal": {
+      "detailedDescription": "日本語のレポートや発表資料、学習資料を効率よく組版できるよう、自作Typstライブラリを開発しています。表紙や目次・図表を備えたreport、Polyluxを用いたslide、配点集計や解答表示切替を備えたworksheet、定義・定理・証明などを整形するnoteを提供しています。それぞれの配布版・開発版を選択し、使用例のPDFやインストールコマンドを確認できるカタログサイトも構築しました。",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "./src/assets/projects/mytypstlibs/slide.png",
+          "alt": "スライド（slide）の使用例",
+          "caption": "スライド（slide）の使用例"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/mytypstlibs/report.png",
+          "alt": "レポート（report）の使用例",
+          "caption": "レポート（report）の使用例"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/mytypstlibs/worksheet.png",
+          "alt": "演習プリント（worksheet）の使用例",
+          "caption": "演習プリント（worksheet）の使用例"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/mytypstlibs/note.png",
+          "alt": "学習ノート（note）の使用例",
+          "caption": "学習ノート（note）の使用例"
+        }
+      ]
+    }
+  },
+  "ppmc": {
+    "name": "ppmc",
+    "description": "PDFの発表者画面と聴衆画面を分離するRust製プレゼンテーションツール。スマートフォン連携も目指して開発。",
+    "type": "desktop-app",
+    "status": "in-progress",
+    "featured": false,
+    "period": "2026年7月〜",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "Rust",
+      "Tauri",
+      "TypeScript",
+      "Vite",
+      "PDFium",
+      "GitHub Actions"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-file-pdf"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/ppmc",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "発表者画面と聴衆画面のページ同期",
+      "PDFiumによるPDF描画とキャッシュ",
+      "独自の発表者ノートファイルに対応",
+      "Linux向けAppImage・debの配布ワークフロー"
+    ],
+    "modal": {
+      "detailedDescription": "pdf-presenter-mobile-console（ppmc）は、PDFをそのままスライドとして利用できるプレゼンテーションツールです。RustとTauriで2画面の表示・ページ同期、PDFiumによる描画、発表者ノートを実装しました。今後はスマートフォンのブラウザーからページ送りやタイマーを操作できるモバイルコンソールを目指しています。"
+    }
+  },
+  "stackboard": {
+    "name": "StackBoard",
+    "description": "ロボット用基板の状態・修理履歴をQRコードで管理するWebシステム。",
+    "type": "web-app",
+    "status": "completed",
+    "featured": false,
+    "period": "2026年5月",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "Fastify",
+      "Drizzle ORM",
+      "SQLite",
+      "Vite"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-microchip"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/StackBoard",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "QRコードで対象基板を識別",
+      "ステータス更新と修理ログの一元管理",
+      "Fastify APIとSQLiteによるデータ管理",
+      "CLIからのバックアップ操作"
+    ],
+    "modal": {
+      "detailedDescription": "部活動で使用する基板の状態と修理履歴を共有するために開発した管理システムです。QRコードから個体を特定し、状態の更新や修理記録の追記を行えます。TypeScript製のWeb UIとFastify APIを組み合わせ、Drizzle ORMとSQLiteでデータを管理しています。"
+    }
+  },
+  "quizadmin": {
+    "name": "QuizAdmin",
+    "description": "スマートフォンで参加できるリアルタイムクイズシステム。出題、回答集計、採点、ランキングを管理。",
+    "type": "web-app",
+    "status": "completed",
+    "featured": false,
+    "period": "2026年4月",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "Socket.IO",
+      "SQLite"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-circle-question"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/QuizAdmin",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "Socket.IOによる出題・回答状況のリアルタイム同期",
+      "選択式・記述式の回答受付と採点",
+      "得点管理・順位表示・ランキング",
+      "問題セットのSQLite保存とQRコード参加"
+    ],
+    "modal": {
+      "detailedDescription": "出題者が問題を配信し、参加者がスマートフォンから回答するクイズ運営用Webアプリです。出題者側では回答状況の集計、正誤判定、得点の調整ができ、参加者には判定結果やランキングがリアルタイムに反映されます。問題セットの保存・再利用や再接続時の回答下書き復元にも対応しています。"
+    }
+  },
+  "seat-exchanger": {
+    "name": "SeatExchanger",
+    "description": "Elixirで開発した教室向け席替えWebアプリ。クラス・生徒管理、座席の可視化、制約付きの席替えに対応。",
+    "type": "web-app",
+    "status": "completed",
+    "featured": false,
+    "period": "2025年9月〜2026年5月",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "Elixir",
+      "Phoenix",
+      "LiveView",
+      "Ecto",
+      "SQLite",
+      "Nerves"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-chair"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/Seat-Exchanger",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "クラス・生徒・座席配置の管理",
+      "ランダムおよび制約付きの席替え",
+      "Phoenix LiveViewによる座席表示",
+      "Nervesによる組み込み環境への対応"
+    ],
+    "modal": {
+      "detailedDescription": "教室の行数・列数と生徒を登録し、席替えを実行・管理するWebアプリです。ランダム配置や制約付き配置、席の交換に対応しています。ElixirとPhoenix LiveViewで画面を構成し、Ecto・SQLiteでクラスと座席情報を管理します。Nervesを用いた組み込みデバイスでの運用にも対応した構成です。"
+    }
+  },
+  "advtodoapp": {
+    "name": "AdvTodoApp",
+    "description": "架空のスポンサー広告が登場するTodoアプリ。タスク管理と広告を閉じるための独特な操作を組み合わせた。",
+    "type": "web-app",
+    "status": "completed",
+    "featured": false,
+    "period": "2026年10月〜12月",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "CSS"
+    ],
+    "image": {
+      "type": "file",
+      "src": "./src/assets/projects/advtodoapp/task-dashboard.png",
+      "alt": "AdvTodoApp タスク管理画面"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/AdvTodoApp",
+      "demo": "https://nyayuta1060.github.io/AdvTodoApp/",
+      "article": null
+    },
+    "highlights": [
+      "期限・優先度・カテゴリ・メモによるタスク管理",
+      "商品ごとに異なる広告解除操作",
+      "架空の商品ページや広告なしモードの購入デモ",
+      "スマートフォン対応とGitHub Pagesでの公開"
+    ],
+    "modal": {
+      "detailedDescription": "広告の多いWebサイトを題材にしたTodoアプリです。タスクを完了すると架空のスポンサー広告が表示され、荷物を開梱したり、複数の確認画面を通過したりして閉じる仕組みを用意しました。広告の内容と解除方法を分けて実装し、商品ごとに異なる体験を組み合わせています。期限やカテゴリによる絞り込みなど、タスク管理機能も備えています。",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "./src/assets/projects/advtodoapp/task-dashboard.png",
+          "alt": "タスク一覧とスポンサー広告",
+          "caption": "タスク一覧とスポンサー広告"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/advtodoapp/package-ad.png",
+          "alt": "荷物を開梱して閉じる広告",
+          "caption": "荷物を開梱して閉じる広告"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/advtodoapp/confirmation-ad.png",
+          "alt": "複数の確認操作を行う広告",
+          "caption": "複数の確認操作を行う広告"
+        },
+        {
+          "type": "image",
+          "src": "./src/assets/projects/advtodoapp/mobile-ad-free.png",
+          "alt": "スマートフォンの広告なしモード",
+          "caption": "スマートフォンの広告なしモード"
+        }
+      ]
+    }
+  },
+  "luanti-server-gui": {
+    "name": "Luanti Server GUI",
+    "description": "Docker Composeで稼働するLuantiサーバーの起動・停止・状態確認をGUIから操作する管理ツール。",
+    "type": "desktop-app",
+    "status": "completed",
+    "featured": false,
+    "period": "2026年11月",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "Python",
+      "Tkinter",
+      "Docker",
+      "Docker Compose"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-server"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/Luanti-Server-GUI",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "サーバーの起動・停止・再起動",
+      "動作状態とログの表示",
+      "CPU・メモリ使用量の確認",
+      "TkinterによるGUI操作"
+    ],
+    "modal": {
+      "detailedDescription": "LuantiのゲームサーバーをDocker Composeで構成し、PythonとTkinterで管理画面を制作しました。普段のサーバー操作をボタンから行えるようにし、稼働状態、ログ、CPU・メモリ使用量を同じ画面から確認できる構成です。"
+    }
+  },
+  "dotfiles": {
+    "name": "dotfiles",
+    "description": "Ubuntuの開発環境構築と個人設定の管理を自動化。対話式セットアップ、設定ファイルのリンク・検証を実装。",
+    "type": "automation",
+    "status": "in-progress",
+    "featured": false,
+    "period": "2026年6月〜現在",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "Shell",
+      "Bash",
+      "Zsh",
+      "Git",
+      "Ubuntu"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-terminal"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/dotfiles",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "対話式インストーラーで導入内容を選択",
+      "開発ツール・シェル・エディター設定を管理",
+      "シンボリックリンクと既存設定のバックアップ",
+      "ドライランと設定検証スクリプト"
+    ],
+    "modal": {
+      "detailedDescription": "新しい端末でも使い慣れた開発環境を再現できるよう、シェルやエディター、ターミナルの設定とセットアップ処理をGitで管理しています。Ubuntu向けの一括導入、設定のみのリンク、LaTeX環境の追加を対話的に選べるスクリプトを用意し、既存の設定を退避する機能や実行内容の確認、導入後の検証も実装しています。"
+    }
+  },
+  "pydiscussassister": {
+    "name": "PyDiscussAssister",
+    "description": "マイクから取得した音声をWhisperで文字起こしするリアルタイム音声認識ツール。",
+    "type": "ai-ml",
+    "status": "completed",
+    "featured": false,
+    "period": "2025年4月",
+    "role": null,
+    "developmentType": "personal",
+    "teamSize": null,
+    "technologies": [
+      "Python",
+      "Whisper",
+      "PyTorch",
+      "PyAudio",
+      "FFmpeg"
+    ],
+    "image": {
+      "type": "icon",
+      "icon": "fas fa-microphone"
+    },
+    "links": {
+      "github": "https://github.com/Nyayuta1060/PyDiscussAssister",
+      "demo": null,
+      "article": null
+    },
+    "highlights": [
+      "マイクからの音声の連続取得",
+      "Whisperによるローカル音声認識",
+      "短い間隔での文字起こし結果表示"
+    ],
+    "modal": {
+      "detailedDescription": "会話や議論の内容をテキストとして確認できるようにするために制作したPython製の音声認識アプリです。PyAudioでマイク入力を取得し、Whisperモデルで一定間隔ごとに文字起こしを行います。"
+    }
   }
 }
