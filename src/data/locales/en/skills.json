@@ -38,6 +38,45 @@
       "github": null
     }
   },
+  "typescript": {
+    "name": "TypeScript",
+    "category": "frontend",
+    "level": "Intermediate",
+    "frequency": "As needed",
+    "usage": "Frontend and backend API development",
+    "experience": "Since August 2025",
+    "comment": "Used in StackBoard, QuizAdmin, AdvTodoApp and other projects. I use type definitions to improve code maintainability.",
+    "links": {
+      "official": "https://www.typescriptlang.org/",
+      "github": "https://github.com/microsoft/TypeScript"
+    }
+  },
+  "react": {
+    "name": "React",
+    "category": "frontend",
+    "level": "Intermediate",
+    "frequency": "As needed",
+    "usage": "Web application UI development and component design",
+    "experience": "Since August 2025",
+    "comment": "Used in the React migration of NullTasker and in AdvTodoApp. I organize interfaces and state around components.",
+    "links": {
+      "official": "https://react.dev/",
+      "github": "https://github.com/facebook/react"
+    }
+  },
+  "vite": {
+    "name": "Vite",
+    "category": "frontend",
+    "level": "Beginner",
+    "frequency": "As needed",
+    "usage": "Frontend development server and builds",
+    "experience": "Since November 2025",
+    "comment": "Used as the frontend build and development tool in ppmc, StackBoard, AdvTodoApp and other projects.",
+    "links": {
+      "official": "https://vite.dev/",
+      "github": "https://github.com/vitejs/vite"
+    }
+  },
   "nodejs": {
     "name": "Node.js",
     "category": "backend",
@@ -116,6 +155,58 @@
       "github": "https://github.com/rust-lang/rust"
     }
   },
+  "c": {
+    "name": "C",
+    "category": "backend",
+    "level": "Beginner",
+    "frequency": "As needed",
+    "usage": "Microcontroller firmware and fundamental programming",
+    "experience": "Since April 2026",
+    "comment": "Used in programming coursework and STM32-based robot control code.",
+    "links": {
+      "official": "https://www.open-std.org/jtc1/sc22/wg14/",
+      "github": null
+    }
+  },
+  "csharp": {
+    "name": "C#",
+    "category": "backend",
+    "level": "Intermediate",
+    "frequency": "As needed",
+    "usage": "Game logic and VR interactions in Unity",
+    "experience": "Since May 2026",
+    "comment": "Used for in-game events, player interactions and object behavior in Yukai.",
+    "links": {
+      "official": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+      "github": "https://github.com/dotnet/csharplang"
+    }
+  },
+  "sqlite": {
+    "name": "SQLite",
+    "category": "backend",
+    "level": "Intermediate",
+    "frequency": "As needed",
+    "usage": "Application data persistence",
+    "experience": "Since September 2025",
+    "comment": "Used for storing and querying application data in SeatExchanger, StackBoard and QuizAdmin.",
+    "links": {
+      "official": "https://www.sqlite.org/",
+      "github": null
+    }
+  },
+  "nerves": {
+    "name": "Nerves",
+    "category": "backend",
+    "level": "Beginner",
+    "frequency": "As needed",
+    "usage": "Embedded systems development using Elixir",
+    "experience": "Since September 2025",
+    "comment": "Used while developing embedded deployment support for SeatExchanger.",
+    "links": {
+      "official": "https://nerves-project.org/",
+      "github": "https://github.com/nerves-project/nerves"
+    }
+  },
   "pytorch": {
     "name": "PyTorch",
     "category": "ai-ml",
@@ -179,6 +270,71 @@
     "links": {
       "official": "https://www.docker.com/",
       "github": "https://github.com/docker"
+    }
+  },
+  "linux": {
+    "name": "Linux",
+    "category": "tools",
+    "level": "Intermediate",
+    "frequency": "As needed",
+    "usage": "Development environment, server management and system configuration",
+    "experience": "Since June 2026",
+    "comment": "I primarily use Ubuntu for development and automate environment setup and configuration management through dotfiles.",
+    "links": {
+      "official": "https://www.kernel.org/",
+      "github": "https://github.com/torvalds/linux"
+    }
+  },
+  "bash": {
+    "name": "Bash",
+    "category": "tools",
+    "level": "Intermediate",
+    "frequency": "As needed",
+    "usage": "Automation of setup, builds and installation",
+    "experience": "Since June 2026",
+    "comment": "Used in dotfiles and my software distribution workflows, including interactive setup and configuration checks.",
+    "links": {
+      "official": "https://www.gnu.org/software/bash/",
+      "github": null
+    }
+  },
+  "tauri": {
+    "name": "Tauri",
+    "category": "tools",
+    "level": "Intermediate",
+    "frequency": "As needed",
+    "usage": "Desktop application development with Rust and web technologies",
+    "experience": "Since November 2025",
+    "comment": "Used in ppmc, AxioTome and Re-SerialMotor to connect Rust functionality with a web-based frontend.",
+    "links": {
+      "official": "https://tauri.app/",
+      "github": "https://github.com/tauri-apps/tauri"
+    }
+  },
+  "unity": {
+    "name": "Unity",
+    "category": "tools",
+    "level": "Intermediate",
+    "frequency": "As needed",
+    "usage": "3D game and VR application development",
+    "experience": "Since May 2026",
+    "comment": "Used to develop Yukai, including scene construction, game systems and support for both VR and PC controls.",
+    "links": {
+      "official": "https://unity.com/",
+      "github": null
+    }
+  },
+  "openxr": {
+    "name": "OpenXR",
+    "category": "tools",
+    "level": "Beginner",
+    "frequency": "As needed",
+    "usage": "VR controller input and head tracking",
+    "experience": "Since November 2026",
+    "comment": "Used to support VR on Quest in Yukai, with Unity integration and VR device testing.",
+    "links": {
+      "official": "https://www.khronos.org/openxr/",
+      "github": "https://github.com/KhronosGroup/OpenXR-SDK"
     }
   },
   "git": {
@@ -256,6 +412,19 @@
     "links": {
       "official": "https://zed.dev/",
       "github": "https://github.com/zed-industries/zed"
+    }
+  },
+  "neovim": {
+    "name": "Neovim",
+    "category": "tools",
+    "level": "Beginner",
+    "frequency": "As needed",
+    "usage": "Code editing and Lua-based editor configuration",
+    "experience": "Since July 2026",
+    "comment": "I manage Lua configuration and plugins in dotfiles and adapt Neovim to my development environment.",
+    "links": {
+      "official": "https://neovim.io/",
+      "github": "https://github.com/neovim/neovim"
     }
   },
   "typst": {

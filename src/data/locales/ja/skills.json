@@ -38,6 +38,45 @@
       "github": null
     }
   },
+  "typescript": {
+    "name": "TypeScript",
+    "category": "frontend",
+    "level": "中級",
+    "frequency": "必要に応じて",
+    "usage": "フロントエンド開発、バックエンドAPI開発",
+    "experience": "2025年8月〜",
+    "comment": "StackBoard・QuizAdmin・AdvTodoAppなどで使用しています。型定義を活用して、コードの保守性を高めるようにしています。",
+    "links": {
+      "official": "https://www.typescriptlang.org/",
+      "github": "https://github.com/microsoft/TypeScript"
+    }
+  },
+  "react": {
+    "name": "React",
+    "category": "frontend",
+    "level": "中級",
+    "frequency": "必要に応じて",
+    "usage": "WebアプリのUI開発、コンポーネント設計",
+    "experience": "2025年8月〜",
+    "comment": "NullTaskerのReact移行やAdvTodoAppの制作で使用しました。コンポーネントごとに画面と状態を管理しています。",
+    "links": {
+      "official": "https://react.dev/",
+      "github": "https://github.com/facebook/react"
+    }
+  },
+  "vite": {
+    "name": "Vite",
+    "category": "frontend",
+    "level": "初級",
+    "frequency": "必要に応じて",
+    "usage": "フロントエンドの開発サーバー、ビルド",
+    "experience": "2025年11月〜",
+    "comment": "ppmc、StackBoard、AdvTodoAppなどの開発環境として使用しています。",
+    "links": {
+      "official": "https://vite.dev/",
+      "github": "https://github.com/vitejs/vite"
+    }
+  },
   "nodejs": {
     "name": "Node.js",
     "category": "backend",
@@ -116,6 +155,58 @@
       "github": "https://github.com/rust-lang/rust"
     }
   },
+  "c": {
+    "name": "C",
+    "category": "backend",
+    "level": "初級",
+    "frequency": "必要に応じて",
+    "usage": "マイコン向けファームウェア、基本的なプログラム",
+    "experience": "2026年4月〜",
+    "comment": "授業でのプログラミングや、STM32を用いたロボット制御のコードで使用しています。",
+    "links": {
+      "official": "https://www.open-std.org/jtc1/sc22/wg14/",
+      "github": null
+    }
+  },
+  "csharp": {
+    "name": "C#",
+    "category": "backend",
+    "level": "中級",
+    "frequency": "必要に応じて",
+    "usage": "Unityでのゲームロジック、VR操作の実装",
+    "experience": "2026年5月〜",
+    "comment": "誘界の制作でゲーム内のイベント、プレイヤー操作、オブジェクトの制御などを実装しました。",
+    "links": {
+      "official": "https://learn.microsoft.com/ja-jp/dotnet/csharp/",
+      "github": "https://github.com/dotnet/csharplang"
+    }
+  },
+  "sqlite": {
+    "name": "SQLite",
+    "category": "backend",
+    "level": "中級",
+    "frequency": "必要に応じて",
+    "usage": "アプリケーションのデータ永続化",
+    "experience": "2025年9月〜",
+    "comment": "SeatExchanger、StackBoard、QuizAdminでデータの保存・検索に利用しています。",
+    "links": {
+      "official": "https://www.sqlite.org/",
+      "github": null
+    }
+  },
+  "nerves": {
+    "name": "Nerves",
+    "category": "backend",
+    "level": "初級",
+    "frequency": "必要に応じて",
+    "usage": "Elixirによる組み込みシステム開発",
+    "experience": "2025年9月〜",
+    "comment": "SeatExchangerの組み込み環境への対応を進めるために使用しています。",
+    "links": {
+      "official": "https://nerves-project.org/",
+      "github": "https://github.com/nerves-project/nerves"
+    }
+  },
   "pytorch": {
     "name": "PyTorch",
     "category": "ai-ml",
@@ -179,6 +270,71 @@
     "links": {
       "official": "https://www.docker.com/",
       "github": "https://github.com/docker"
+    }
+  },
+  "linux": {
+    "name": "Linux",
+    "category": "tools",
+    "level": "中級",
+    "frequency": "必要に応じて",
+    "usage": "開発環境、サーバー管理、システム設定",
+    "experience": "2026年6月〜",
+    "comment": "Ubuntuを中心に開発環境として利用しています。dotfilesで環境構築と設定管理を自動化しています。",
+    "links": {
+      "official": "https://www.kernel.org/",
+      "github": "https://github.com/torvalds/linux"
+    }
+  },
+  "bash": {
+    "name": "Bash",
+    "category": "tools",
+    "level": "中級",
+    "frequency": "必要に応じて",
+    "usage": "セットアップ・ビルド・インストール処理の自動化",
+    "experience": "2026年6月〜",
+    "comment": "dotfilesや自作ツールの配布で使用しています。対話式セットアップや設定検証をスクリプト化しています。",
+    "links": {
+      "official": "https://www.gnu.org/software/bash/",
+      "github": null
+    }
+  },
+  "tauri": {
+    "name": "Tauri",
+    "category": "tools",
+    "level": "中級",
+    "frequency": "必要に応じて",
+    "usage": "RustとWeb技術を用いたデスクトップアプリ開発",
+    "experience": "2025年11月〜",
+    "comment": "ppmc、AxioTome、Re-SerialMotorなどで使用しています。Rustの処理とWebフロントエンドを連携させています。",
+    "links": {
+      "official": "https://tauri.app/",
+      "github": "https://github.com/tauri-apps/tauri"
+    }
+  },
+  "unity": {
+    "name": "Unity",
+    "category": "tools",
+    "level": "中級",
+    "frequency": "必要に応じて",
+    "usage": "3Dゲーム、VRアプリケーション開発",
+    "experience": "2026年5月〜",
+    "comment": "誘界の制作に使用しました。シーン構築、ゲームシステム、VR／PCの操作対応などに取り組みました。",
+    "links": {
+      "official": "https://unity.com/ja",
+      "github": null
+    }
+  },
+  "openxr": {
+    "name": "OpenXR",
+    "category": "tools",
+    "level": "初級",
+    "frequency": "必要に応じて",
+    "usage": "VRコントローラー入力、頭部トラッキング",
+    "experience": "2026年11月〜",
+    "comment": "誘界のQuest向けVR対応で使用しました。Unityと組み合わせてVRの動作検証を行いました。",
+    "links": {
+      "official": "https://www.khronos.org/openxr/",
+      "github": "https://github.com/KhronosGroup/OpenXR-SDK"
     }
   },
   "git": {
@@ -256,6 +412,19 @@
     "links": {
       "official": "https://zed.dev/",
       "github": "https://github.com/zed-industries/zed"
+    }
+  },
+  "neovim": {
+    "name": "Neovim",
+    "category": "tools",
+    "level": "初級",
+    "frequency": "必要に応じて",
+    "usage": "コード編集、Luaによるエディター設定",
+    "experience": "2026年7月〜",
+    "comment": "dotfilesでLuaの設定やプラグインを管理し、自分の開発環境に合わせて調整しています。",
+    "links": {
+      "official": "https://neovim.io/",
+      "github": "https://github.com/neovim/neovim"
     }
   },
   "typst": {

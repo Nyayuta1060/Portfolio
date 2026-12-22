@@ -518,6 +518,32 @@
   background: linear-gradient(135deg, #239dad, #34c1d3);
 }
 
+/* フルカラーロゴに合わせた背景色 */
+.skill-card:is([data-tech="typescript"], [data-tech="c"], [data-tech="sqlite"], [data-tech="nerves"], [data-tech="tauri"]) .skill-image,
+.skill-modal-icon:is([data-tech="typescript"], [data-tech="c"], [data-tech="sqlite"], [data-tech="nerves"], [data-tech="tauri"]) {
+  background: linear-gradient(135deg, #e7f3ff, #d2e4fa);
+}
+
+.skill-card[data-tech="react"] .skill-image,
+.skill-modal-icon[data-tech="react"] {
+  background: linear-gradient(135deg, #16354a, #29475d);
+}
+
+.skill-card:is([data-tech="csharp"], [data-tech="vite"], [data-tech="openxr"]) .skill-image,
+.skill-modal-icon:is([data-tech="csharp"], [data-tech="vite"], [data-tech="openxr"]) {
+  background: linear-gradient(135deg, #f4efff, #dfd5fa);
+}
+
+.skill-card:is([data-tech="unity"], [data-tech="linux"]) .skill-image,
+.skill-modal-icon:is([data-tech="unity"], [data-tech="linux"]) {
+  background: linear-gradient(135deg, #f5f6f8, #dfe4e9);
+}
+
+.skill-card:is([data-tech="bash"], [data-tech="neovim"]) .skill-image,
+.skill-modal-icon:is([data-tech="bash"], [data-tech="neovim"]) {
+  background: linear-gradient(135deg, #f0f8ec, #d9efdc);
+}
+
 /* ホバー時の強調効果 */
 .skill-card:hover[data-tech="html"] {
   box-shadow: 0 15px 35px rgba(255, 107, 53, 0.3);
